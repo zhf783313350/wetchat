@@ -1,0 +1,58 @@
+/* pages/index/index.wxss */
+
+/* 1. 卡片整体样式 */
+.my-card {
+  display: flex;          /* 开启 Flex 布局，让图片和右边内容并排 */
+  padding: 20rpx;         /* 内边距 */
+  margin: 20rpx;          /* 外边距 */
+  background-color: #fff; /*不仅背景白*/
+  border-radius: 12rpx;   /* 圆角 */
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.1); /* 加一点阴影，更有质感 */
+}
+
+/* 2. 左侧图片样式 */
+.card-img {
+  width: 160rpx;   /* 固定宽度 */
+  height: 160rpx;  /* 固定高度 */
+  border-radius: 8rpx;
+  margin-right: 20rpx; /* 和右边文字拉开距离 */
+  flex-shrink: 0;      /* 防止图片被挤压变形 */
+}
+
+/* 3. 右侧内容区域 */
+.card-info {
+  flex: 1;            /* 占满剩余空间 */
+  display: flex;
+  flex-direction: column; /* 内容上下排列 */
+  justify-content: space-between; /* 均匀分布 */
+}
+
+/* 4. 第一行（标题和时间） */
+.info-top {
+  display: flex;
+  justify-content: space-between; /* 一左一右 */
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.card-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.card-time {
+  font-size: 24rpx;
+  color: #999;
+}
+
+/* 5. 普通文字行 */
+.info-row {
+  font-size: 26rpx;
+  color: #666;
+  margin-top: 4rpx;
+  /* 如果文字太长，显示省略号 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

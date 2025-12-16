@@ -1,0 +1,8 @@
+<view style="padding: 30px; text-align: center;background:#7634cc">
+<view style="margin-top: 30px; padding: 20px;
+background: #f8f8f8; border-radius: 8px;">
+<text style="color: #000000;">接收到的参数是：</text>
+<view style="margin-top: 15px; color: blue;font-size: 20px;
+font-weight: bold;line-height: 1.5;"> {{info}} </view>
+</view>
+</view>
