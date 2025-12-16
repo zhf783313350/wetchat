@@ -1,13 +1,10 @@
 <!-- pages/index/index.wxml -->
 <view class="container">
-  
   <block wx:for="{{goodsList}}" wx:key="id">
     <!-- 自定义卡片容器 -->
     <view class="my-card" bindtap="gotoDetail" data-id="{{item.id}}" data-name="{{item.name}}" data-product="{{item.product}}">
-      
       <!-- 左侧：图片/头像 -->
       <image class="card-img" src="/images/pgsbg.jpg" mode="aspectFill"></image>
-      
       <!-- 右侧：内容区域 -->
       <view class="card-info">
         
