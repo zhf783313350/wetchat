@@ -7,13 +7,11 @@
       <image class="card-img" src="/images/pgsbg.jpg" mode="aspectFill"></image>
       <!-- 右侧：内容区域 -->
       <view class="card-info">
-        
         <!-- 第一行：标题 + 右上角时间 -->
         <view class="info-top">
           <text class="card-name">{{item.name}}</text>
           <text class="card-time">{{item.time}}</text>
         </view>
-
         <!-- 第二行：邮箱 -->
         <view class="info-row">
           <text class="label">邮箱：</text>
